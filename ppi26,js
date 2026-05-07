@@ -1,0 +1,46 @@
+let name = "João";
+let age = 17;
+let isStudent = true;
+
+const PI = 3.14; 
+console.log(PI);
+
+
+let x = 5 + 5; 
+let y = "5" + 5; 
+let z = "Hello" + 5;
+
+console.log(x**2, y, z);
+console.log(typeof x);
+
+
+console.log('5' != 5); 
+console.log('5' == 5); 
+console.log('5' === 5); 
+
+
+console.log(x++); 
+console.log(x);
+console.log(++x);
+
+let isExpression = true && 5+2*3 < 10 || false;
+console.log(isExpression);
+
+if (condition) {
+
+} else {
+
+
+}
+
+
+let text =
+`React é tudo de bom!
+Programar é minha vida!
+EU amo o IFRN!`;
+console.log(text);
+
+for(let index = 0; index < array.length; index++){
+    const element = array[index];
+    
+}
