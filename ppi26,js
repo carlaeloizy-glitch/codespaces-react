@@ -1,3 +1,5 @@
+import { F, N } from "vitest/dist/chunks/reporters.QZ837uWx.js";
+
 let name = "João";
 let age = 17;
 let isStudent = true;
@@ -42,5 +44,118 @@ console.log(text);
 
 for(let index = 0; index < array.length; index++){
     const element = array[index];
-    
+
 }
+
+let fruits = ['Banana', 'Orange', 'Apple'];
+
+console.log(fruits.lenght);
+
+console.log(fruits[0]);
+
+fruits.push('Kiwi');
+console.log(fruits);
+
+console.log(frutas.pop()); 
+console.log(fruits);
+
+console.log(fruits.shift());
+console.log(fruits);
+
+frutas.unshift('Limão'); 
+console.log(fruits);
+
+  
+frutas.splice(2, 0, 'Kiwi', 'Blueberry'); 
+console.log(fruits);
+
+fruits.splice(2, 1);
+console.log(fruits);
+
+fruits.splice(3, 1, 'Kiwi');
+console.log(fruits);
+
+let index = fruits.indexOf('Kiwi');
+console.log(index);
+
+fruits.splice(index, 1, 'Apple');
+console.log(fruits);
+
+fruits.sort();
+console.log(fruits);
+
+fruits.reverse();
+console.log(fruits);
+
+console.log('Sort');
+let fruitsSort = fruits.toSorted();
+console.log(fruits);
+console.log(fruitsReverse);
+
+fruits.sort();
+console.log(fruits);
+
+fruits.reverse();
+console.log(fruits);
+
+const numbers = [45, 4, 9 , 16, 25];
+console.log(numbers);
+
+const numbers2 = [];
+for (let i = 0; i < numbers.length; i++){
+    numbers2.push(numbers[i]*2);
+}
+console.log(numbers);
+console.log(numbers2);
+
+function myFunction()
+
+const numbersMap = numbers.map(myFunction);
+console.log(numbersMap);
+
+console.log(numbers.map((number) => number * 2));
+
+console.log(numbers.toSorted((a, b) => a - b));
+console.log(numbers.toSorted((a, b) => b - a ));
+
+//DESAFIO 2:
+//Questão 01:
+const alunos = [
+  { nome: "Ana", notas: [8, 7, 9] },
+  { nome: "Bruno", notas: [5, 6, 5] },
+  { nome: "Carla", notas: [9, 9, 10] },
+  { nome: "Diego", notas: [6, 7, 8] },
+];
+function AlunosAprovados(listaAlunos) {
+    return listaAlunos
+    .map(a => ({
+        nome: a.nome,
+     media: parseFloat((a.notas.reduce((acc, n) => acc + n, 0) / a.notas.length).toFixed(2))
+    }))
+    .filter(a => a.media >= 7)
+    .sort((a, b) => b.media - a.media);
+}
+console.log(AlunosAprovados(alunos));
+
+
+//Questão 02:
+const filmes = [
+  { titulo: "O Senhor dos Anéis", ano: 2001, genero: "fantasia" },
+  { titulo: "Matrix", ano: 1999, genero: "ficção" },
+  { titulo: "Interestelar", ano: 2014, genero: "ficção" },
+  { titulo: "Divertida Mente", ano: 2015, genero: "animação" },
+];
+function buscarFilmes(genero, criterio){
+    return filmes
+   .filter(f => f.genero === genero)
+   .sort((a, b) => {
+    if(criterio === "ano"){
+        return b.ano - a.ano;
+    }else if (criterio === "titulo"){
+        return a.titulo.localeCompare(b.titulo);
+    }
+    return 0;
+   }) 
+   .map(f => `${f.titulo} (${f.ano}) - ${f.genero}`);
+}
+const resultadosFilmes = buscarFilmes("ficção", "ano");
